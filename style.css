@@ -1,0 +1,5 @@
+.box { display: block; width: 100%; padding: 16px 20px; text-align: left; border: 2px solid #79c0ff; border-radius: 12px; cursor: pointer; }
+#middle { margin-top: 10px; border-color: #ffcf5c; }
+#inner { margin-top: 10px; border-color: #7ee787; background: #1a7f37; }
+label { display: block; margin-top: 14px; }
+#log { min-height: 76px; }
